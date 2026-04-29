@@ -1,0 +1,17 @@
+# TaskFlow 🚀
+
+App de gestión de tareas con filtros y almacenamiento local.
+
+## 🚀 Demo
+https://tu-link.vercel.app
+
+## 🛠 Tecnologías
+- HTML
+- CSS
+- JavaScript
+
+## ✨ Funcionalidades
+- Añadir tareas
+- Marcar completadas
+- Filtros
+- Persistencia
